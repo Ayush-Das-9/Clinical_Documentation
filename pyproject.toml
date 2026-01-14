@@ -8,5 +8,6 @@ dependencies = [
     "groq>=1.2.0",
     "pillow>=12.2.0",
     "pydantic>=2.13.3",
+    "python-dotenv>=1.2.4",
     "requests>=2.33.1",
 ]
