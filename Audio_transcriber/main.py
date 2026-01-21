@@ -1,9 +1,12 @@
 import requests
 import time
+import os
+from dotenv import load_dotenv
+
+load_dotenv(os.path.join(os.path.dirname(__file__), '..', '.env'))
 
 base_url = "https://api.assemblyai.com"
-# Replace with your actual API key
-headers = {"authorization": "6547ac5603344975bfda9452fa8bbc59"} 
+headers = {"authorization": os.getenv("ASSEMBLYAI_API_KEY")}
 
 # 1. Specify the path to your local MP3 file
 file_path = r"E:\Clinical_implementation\Audio_transcriber\audio_file\Doctor-Patient Conversation in Hindi.mp3" # Update this to your file's location
