@@ -1,10 +1,13 @@
 import base64
 import json
+import os
+from dotenv import load_dotenv
 from groq import Groq
 
+load_dotenv()
+
 # 1. Initialize the Groq client 
-# Get your API key from console.groq.com (Do not use the Google one here!)
-client = Groq(api_key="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")
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
 # Helper function to convert the image to base64 (required by Groq/Llama)
 def encode_image(image_path):
